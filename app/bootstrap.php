@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 /**
- * Bootstrap inti aplikasi CashFlash (Arsitektur MVC PHP Native + PostgreSQL).
+ * Bootstrap inti aplikasi CashFlash.
  * Fungsi: Memuat konfigurasi, mendaftarkan autoloader PSR-4 App\*,
  * menginisialisasi sesi & koneksi DB, serta memuat helper global dari Core/Helpers.php.
  */

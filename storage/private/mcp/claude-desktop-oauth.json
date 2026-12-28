@@ -1,0 +1,8 @@
+{
+    "client_id": "kflc_699ba40d98ef564cc7f45bc0",
+    "access_token": "kfl_Z9AmQW95gooTmv88LaAQxnm6prnYm3to6D05Wg-FMSM",
+    "refresh_token": "kflr_iMYEMOS91wkXoSxje-We1iQPCWkuOKtKpnIqxPUU1V0",
+    "expires_at": 1797086779,
+    "scopes": "finance:read finance:write",
+    "resource": "http://127.0.0.1:8000/mcp"
+}

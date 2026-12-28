@@ -1,7 +1,10 @@
 <?php
 declare(strict_types=1);
 
-/** Route the Apache rewrite aliases when PHP's built-in server is used. */
+/**
+ * Nanganin rewrite Apache kalau lagi jalanin pake PHP built-in server.
+ * Biar URL kayak /app.php tetep jalan walaupun tanpa .htaccess.
+ */
 $path = parse_url((string)($_SERVER['REQUEST_URI'] ?? '/'), PHP_URL_PATH) ?: '/';
 
 if ($path === '/.well-known/oauth-authorization-server'

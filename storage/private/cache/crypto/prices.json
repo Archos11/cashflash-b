@@ -1,0 +1,145 @@
+{
+    "time": 1797134250,
+    "data": {
+        "bitcoin": {
+            "usd": 47938,
+            "usd_24h_change": 1.083475917765343,
+            "idr": 882413204,
+            "idr_24h_change": 1.08347591776534,
+            "last_updated_at": 1797134243
+        },
+        "ethereum": {
+            "usd": 1470.09,
+            "usd_24h_change": 0.9282620481644476,
+            "idr": 27060688,
+            "idr_24h_change": 0.9282620481644397,
+            "last_updated_at": 1797134243
+        },
+        "solana": {
+            "usd": 57.52,
+            "usd_24h_change": -0.26379797851589826,
+            "idr": 1058791,
+            "idr_24h_change": -0.26379797851589376,
+            "last_updated_at": 1797134243
+        },
+        "binancecoin": {
+            "usd": 453.07,
+            "usd_24h_change": 1.2267940820928045,
+            "idr": 8339869,
+            "idr_24h_change": 1.226794082092803,
+            "last_updated_at": 1797134243
+        },
+        "sui": {
+            "usd": 0.579831,
+            "usd_24h_change": -0.35769383963803736,
+            "idr": 10673.21,
+            "idr_24h_change": -0.35769383963803275,
+            "last_updated_at": 1797134243
+        },
+        "chainlink": {
+            "usd": 7.18,
+            "usd_24h_change": -0.7219450804001791,
+            "idr": 132118,
+            "idr_24h_change": -0.7219450804001665,
+            "last_updated_at": 1797134243
+        },
+        "avalanche-2": {
+            "usd": 5.79,
+            "usd_24h_change": 0.2392616912050622,
+            "idr": 106586,
+            "idr_24h_change": 0.23926169120505872,
+            "last_updated_at": 1797134243
+        },
+        "near": {
+            "usd": 2.47,
+            "usd_24h_change": -4.010199252088851,
+            "idr": 45425,
+            "idr_24h_change": -4.010199252088852,
+            "last_updated_at": 1797134243
+        },
+        "quant-network": {
+            "usd": 118.94,
+            "usd_24h_change": 4.832771506336061,
+            "idr": 2189422,
+            "idr_24h_change": 4.832771506336067,
+            "last_updated_at": 1797134243
+        },
+        "optimism": {
+            "usd": 0.060817,
+            "usd_24h_change": -0.8479328551895831,
+            "idr": 1119.48,
+            "idr_24h_change": -0.8479328551895808,
+            "last_updated_at": 1797134243
+        },
+        "aave": {
+            "usd": 89.23,
+            "usd_24h_change": 2.1517048808086257,
+            "idr": 1642587,
+            "idr_24h_change": 2.151704880808632,
+            "last_updated_at": 1797134243
+        },
+        "ondo-finance": {
+            "usd": 0.213911,
+            "usd_24h_change": -1.7557104315008427,
+            "idr": 3937.55,
+            "idr_24h_change": -1.755710431500841,
+            "last_updated_at": 1797134243
+        },
+        "hyperliquid": {
+            "usd": 60.15,
+            "usd_24h_change": 1.5352170232346196,
+            "idr": 1107239,
+            "idr_24h_change": 1.5352170232346145,
+            "last_updated_at": 1797134243
+        },
+        "uniswap": {
+            "usd": 3.9,
+            "usd_24h_change": 2.641597248916507,
+            "idr": 71830,
+            "idr_24h_change": 2.6415972489165185,
+            "last_updated_at": 1797134243
+        },
+        "morpho": {
+            "usd": 1.28,
+            "usd_24h_change": -0.9092656643349986,
+            "idr": 23616,
+            "idr_24h_change": -0.9092656643350103,
+            "last_updated_at": 1797134243
+        },
+        "bittensor": {
+            "usd": 147.75,
+            "usd_24h_change": 0.5774926622985455,
+            "idr": 2719672,
+            "idr_24h_change": 0.5774926622985361,
+            "last_updated_at": 1797134243
+        },
+        "render-token": {
+            "usd": 1.053,
+            "usd_24h_change": -0.548243463734638,
+            "idr": 19390.64,
+            "idr_24h_change": -0.548243463734642,
+            "last_updated_at": 1797134243
+        },
+        "akash-network": {
+            "usd": 0.377776,
+            "usd_24h_change": -2.35810721027626,
+            "idr": 6953.89,
+            "idr_24h_change": -2.358107210276265,
+            "last_updated_at": 1797134243
+        },
+        "filecoin": {
+            "usd": 0.391823,
+            "usd_24h_change": -1.2237920308758212,
+            "idr": 7212.46,
+            "idr_24h_change": -1.2237920308758117,
+            "last_updated_at": 1797134243
+        },
+        "zcash": {
+            "usd": 716.88,
+            "usd_24h_change": -1.4437612464653462,
+            "idr": 13195967,
+            "idr_24h_change": -1.443761246465353,
+            "last_updated_at": 1797134243
+        }
+    }
+}
